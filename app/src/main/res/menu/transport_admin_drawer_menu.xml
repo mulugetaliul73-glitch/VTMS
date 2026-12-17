@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_dashboard" android:title="Dashboard" />
+    <item android:id="@+id/nav_vehicle_management" android:title="Vehicle Management" />
+    <item android:id="@+id/nav_driver_management" android:title="Driver Management" />
+    <item android:id="@+id/nav_route_management" android:title="Route Management" />
+    <item android:id="@+id/nav_area_management" android:title="Area Management" />
+    <item android:id="@+id/nav_transport_stop" android:title="Transport Stop" />
+    <item android:id="@+id/nav_route_assignment" android:title="Route Assignment" />
+    <item android:id="@+id/nav_vehicle_logs" android:title="Vehicle Logs" />
+    <item android:id="@+id/nav_vehicle_rates" android:title="Vehicle Rates" />
+    <item android:id="@+id/nav_event_hire" android:title="Event Hire" />
+    <item android:id="@+id/nav_inventory_management" android:title="Inventory Management" />
+    <item android:id="@+id/nav_budget_management" android:title="Budget Management" />
+    <item android:id="@+id/nav_expenditure_management" android:title="Expenditure Management" />
+    <item android:id="@+id/nav_vehicle_report" android:title="Vehicle Report" />
+    <item android:id="@+id/nav_settings" android:title="Settings" android:icon="@android:drawable/ic_menu_preferences" />
+</menu>

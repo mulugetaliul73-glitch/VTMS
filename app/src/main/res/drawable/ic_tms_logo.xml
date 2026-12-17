@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Blue Rounded Square Base -->
+    <path
+        android:fillColor="#0066FF"
+        android:pathData="M12,4 Q4,4 4,12 L4,96 Q4,104 12,104 L96,104 Q104,104 104,96 L104,12 Q104,4 96,4 Z"/>
+
+    <!-- Inner White Rounded Card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,14 Q10,14 10,18 L10,80 Q10,84 14,84 L94,84 Q98,84 98,80 L98,18 Q98,14 94,14 Z"/>
+
+    <!-- Orange Location Pin -->
+    <path
+        android:fillColor="#FF9900"
+        android:pathData="M28,34 A8,8 0 1,1 44,34 C44,42 36,52 36,52 C36,52 28,42 28,34 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,30 A3,3 0 1,0 36,36 A3,3 0 1,0 36,30 Z"/>
+
+    <!-- City Skyline Silhouette -->
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M14,60 L18,60 L18,52 L22,52 L22,60 L26,60 L26,48 L32,48 L32,60 L78,60 L78,44 L84,44 L84,60 L94,60 L94,84 L14,84 Z"/>
+
+    <!-- Road & Curved Lines -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M20,64 C40,58 68,58 92,64 L92,72 C68,66 40,66 20,72 Z"/>
+    <path
+        android:fillColor="#FFB703"
+        android:pathData="M30,65 C45,61 63,61 78,65"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFB703"/>
+
+    <!-- Bus Silhouette -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M52,38 L82,38 C84,38 85,40 85,42 L85,58 L52,58 Z M54,40 L82,40 L84,48 L54,48 Z M56,58 A2.5,2.5 0 1,1 51,58 A2.5,2.5 0 1,1 56,58 Z M80,58 A2.5,2.5 0 1,1 75,58 A2.5,2.5 0 1,1 80,58 Z"/>
+
+    <!-- Bold TMS Text -->
+    <path
+        android:fillColor="#0A2540"
+        android:pathData="M30,90 L35,90 L35,102 L40,102 L40,90 L45,90 L45,86 L30,86 Z M48,86 L53,86 L57,94 L61,86 L66,86 L66,102 L61,102 L61,92 L57,99 L53,99 L49,92 L49,102 L44,102 L44,86 Z M70,86 L82,86 L82,89 L74,89 L74,92 L80,92 L80,95 L74,95 L74,99 L82,99 L82,102 L70,102 Z"/>
+</vector>

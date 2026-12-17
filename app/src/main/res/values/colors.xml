@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tms_background">#0A192F</color>
+    <color name="tms_card_background">#1E293B</color>
+    <color name="tms_primary_blue">#1565C0</color>
+    <color name="tms_secondary_blue">#1E3A8A</color>
+    <color name="tms_text">#FFFFFF</color>
+    <color name="tms_secondary_text">#94A3B8</color>
+    <color name="tms_orange">#FFB703</color>
+    <color name="tms_border">#334155</color>
+</resources>

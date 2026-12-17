@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F5F9"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="#261366"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:text="Generate Vehicle Pass"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Vehicle Summary Strip -->
+            <TextView
+                android:id="@+id/tvSelectedVehicleStrip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:padding="12dp"
+                android:text="Vehicle: -"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Vehicle Information Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Vehicle Information"
+                    android:textColor="#1E3A8A"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvInfoReg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Registration Number: -"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvInfoMakeModel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Make &amp; Model: -"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvInfoType"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Vehicle Type: -"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvInfoFuel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Fuel Type: -"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvInfoCapacity"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Capacity: -"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvInfoStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Status: -"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- Note Box -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:padding="12dp"
+                android:text="Note: The vehicle pass will be generated with the BZU Transport Department design. This pass contains vehicle information and can be printed or downloaded."
+                android:textSize="12sp" />
+
+            <!-- Real-Time Official Pass Preview Container (3.13.1) -->
+            <LinearLayout
+                android:id="@+id/previewContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="#E2E8F0"
+                android:orientation="vertical"
+                android:padding="10dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text="Official Pass Preview (BZU Transport Department)"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <include
+                    android:id="@+id/includedPassCard"
+                    layout="@layout/layout_bzu_vehicle_pass_card" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Bar: Cancel, Preview, Print Vehicle Pass -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:gravity="end"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <Button
+            android:id="@+id/btnPassCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:text="Cancel" />
+
+        <Button
+            android:id="@+id/btnPassPreview"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:layout_marginStart="8dp"
+            android:text="Preview" />
+
+        <Button
+            android:id="@+id/btnPassPrint"
+            android:layout_width="wrap_content"
+            android:layout_height="42dp"
+            android:layout_marginStart="8dp"
+            android:text="Print Vehicle Pass" />
+    </LinearLayout>
+</LinearLayout>

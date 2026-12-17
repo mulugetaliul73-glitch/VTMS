@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvSaleSrNo"
+        android:layout_width="45dp"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textColor="#333333" />
+
+    <TextView
+        android:id="@+id/tvSaleVehicle"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:text="BZU-101"
+        android:textColor="#1A1C2E"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvSaleDate"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:text="12/10/2026"
+        android:textColor="#333333" />
+
+    <TextView
+        android:id="@+id/tvSalePrice"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:text="Rs. 1,250,000"
+        android:textColor="#059669"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvSaleBuyer"
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:text="Ali Traders"
+        android:textColor="#333333" />
+
+    <TextView
+        android:id="@+id/tvSaleNotes"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Vehicle sold as surplus"
+        android:textColor="#555555"
+        android:textSize="12sp" />
+
+    <!-- Actions: View, Edit, Delete -->
+    <LinearLayout
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnViewSale"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="View Sale"
+            android:src="@android:drawable/ic_menu_view" />
+
+        <ImageButton
+            android:id="@+id/btnEditSale"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Edit Sale"
+            android:src="@android:drawable/ic_menu_edit" />
+
+        <ImageButton
+            android:id="@+id/btnDeleteSale"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Delete Sale"
+            android:src="@android:drawable/ic_menu_delete" />
+    </LinearLayout>
+
+</LinearLayout>

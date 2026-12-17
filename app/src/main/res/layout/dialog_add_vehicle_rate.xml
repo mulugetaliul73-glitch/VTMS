@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Vehicle Rate Form"
+        android:textColor="#241663"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etRateVehicleType"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Vehicle Type (e.g. Bus, Coaster)"
+        android:inputType="text"
+        android:paddingHorizontal="10dp" />
+
+    <EditText
+        android:id="@+id/etRatePerKm"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Rate Per Km (e.g. 50.0)"
+        android:inputType="numberDecimal"
+        android:paddingHorizontal="10dp" />
+
+    <EditText
+        android:id="@+id/etRatePerDay"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Rate Per Day (e.g. 15000.0)"
+        android:inputType="numberDecimal"
+        android:paddingHorizontal="10dp" />
+
+</LinearLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".BzuTmsApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="Transport Management System"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+
+        <activity android:name=".RegisterActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".DashboardActivity" android:exported="false" />
+        <activity android:name=".VehicleActivity" android:exported="false" />
+        <activity android:name=".DriverScheduleActivity" android:exported="false" />
+        <activity android:name=".RouteStopsActivity" android:exported="false" />
+        <activity android:name=".VehicleLogsActivity" android:exported="false" />
+        <activity android:name=".VehicleSalesActivity" android:exported="false" />
+        <activity android:name="com.example.tms.vehicles.VehicleSalesActivity" android:exported="false" />
+        <activity android:name=".VehicleRequestsActivity" android:exported="false" />
+        <activity android:name="com.example.tms.requests.VehicleRequestsActivity" android:exported="true" />
+        <activity android:name=".InventoryActivity" android:exported="false" />
+        <activity android:name=".BudgetExpenditureActivity" android:exported="false" />
+        <activity android:name=".ReportsActivity" android:exported="false" />
+        <activity android:name="com.example.tms.admin.TransportAdminDashboardActivity" android:exported="true" />
+        <activity android:name="com.example.tms.admin.AdminLoginActivity" android:exported="false" />
+        <activity android:name="com.example.tms.vehicles.FleetManagementActivity" android:exported="true" />
+        <activity android:name="com.example.tms.vehicles.AddVehicleActivity" android:exported="false" />
+        <activity android:name="com.example.tms.vehicles.GenerateVehiclePassActivity" android:exported="false" />
+        <activity android:name="com.example.tms.vehicles.PreviewPrintVehiclePassActivity" android:exported="false" />
+        <activity android:name="com.example.tms.drivers.AddDriverActivity" android:exported="false" />
+        <activity android:name="com.example.tms.drivers.AddDriverOvertimeRecordActivity" android:exported="false" />
+        <activity android:name="com.example.tms.drivers.AllOvertimeRecordsActivity" android:exported="false" />
+        <activity android:name="com.example.tms.maintenance.VehicleLogsManagementActivity" android:exported="true" />
+        <activity android:name="com.example.tms.routes.RouteManagementActivity" android:exported="true" />
+        <activity android:name="com.example.tms.routes.AreaManagementActivity" android:exported="false" />
+        <activity android:name="com.example.tms.routes.TransportStopsActivity" android:exported="false" />
+        <activity android:name="com.example.tms.routes.RouteAssignmentActivity" android:exported="false" />
+        <activity android:name="com.example.tms.drivers.DriverManagementActivity" android:exported="true" />
+        <activity android:name="com.example.tms.drivers.DriverScheduleActivity" android:exported="false" />
+        <activity android:name="com.example.tms.drivers.DriverOvertimeTrackingActivity" android:exported="false" />
+        <activity android:name="com.example.tms.vehicles.VehicleRatesActivity" android:exported="false" />
+        <activity android:name="com.example.tms.vehicles.EventHireActivity" android:exported="false" />
+        <activity android:name="com.example.tms.SettingsActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

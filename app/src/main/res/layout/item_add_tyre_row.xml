@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Header Row: Green Check Badge Tyre #N + Delete Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvTyreRowNumber"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="✔ Tyre #1"
+            android:textColor="#16A34A"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnDeleteTyreRow"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Remove Tyre"
+            android:src="@android:drawable/ic_menu_delete" />
+    </LinearLayout>
+
+    <!-- Position & Serial Number Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etTyreRowPosition"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@android:drawable/edit_text"
+            android:hint="Position (e.g. Front Left)"
+            android:inputType="textCapWords"
+            android:paddingHorizontal="8dp"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/etTyreRowSerialNumber"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:background="@android:drawable/edit_text"
+            android:hint="Serial Number"
+            android:inputType="textCapCharacters"
+            android:paddingHorizontal="8dp"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Brand & Size Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etTyreRowBrand"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@android:drawable/edit_text"
+            android:hint="Brand (e.g. Michelin)"
+            android:inputType="textCapWords"
+            android:paddingHorizontal="8dp"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/etTyreRowSize"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:background="@android:drawable/edit_text"
+            android:hint="Size (e.g. 205/55R16)"
+            android:inputType="text"
+            android:paddingHorizontal="8dp"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Condition Dropdown -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Condition"
+            android:textColor="#64748B"
+            android:textSize="11sp" />
+
+        <Spinner
+            android:id="@+id/spTyreRowCondition"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="2dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:paddingHorizontal="6dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvLogSrNo"
+        android:layout_width="45dp"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textColor="#333333" />
+
+    <TextView
+        android:id="@+id/tvLogVehicleReg"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:text="BZU-101"
+        android:textColor="#1A1C2E"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvLogDate"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:text="12/10/2026"
+        android:textColor="#333333" />
+
+    <TextView
+        android:id="@+id/tvLogVendorName"
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:text="PSO Fuel Station"
+        android:textColor="#333333" />
+
+    <TextView
+        android:id="@+id/tvLogTypeBadge"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingStart="8dp"
+        android:paddingTop="3dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="3dp"
+        android:text="Fuel"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvLogDetails"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="50 Ltrs Diesel @ Rs.280"
+        android:textColor="#555555"
+        android:textSize="12sp" />
+
+    <!-- Print Button per row -->
+    <LinearLayout
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/btnPrintLog"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Print Receipt"
+            android:src="@android:drawable/ic_menu_save" />
+    </LinearLayout>
+
+    <!-- Actions: View, Edit, Delete -->
+    <LinearLayout
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnViewLog"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="View Log"
+            android:src="@android:drawable/ic_menu_view" />
+
+        <ImageButton
+            android:id="@+id/btnEditLog"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Edit Log"
+            android:src="@android:drawable/ic_menu_edit" />
+
+        <ImageButton
+            android:id="@+id/btnDeleteLog"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Delete Log"
+            android:src="@android:drawable/ic_menu_delete" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Event Hire Form"
+        android:textColor="#241663"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etHireEventName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Event Name (e.g. Sports Gala)"
+        android:inputType="text"
+        android:paddingHorizontal="10dp" />
+
+    <EditText
+        android:id="@+id/etHireOrganizer"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Organizer / Department"
+        android:inputType="text"
+        android:paddingHorizontal="10dp" />
+
+    <EditText
+        android:id="@+id/etHireVehicleReq"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Vehicle Requirement (e.g. 3 Buses)"
+        android:inputType="text"
+        android:paddingHorizontal="10dp" />
+
+</LinearLayout>

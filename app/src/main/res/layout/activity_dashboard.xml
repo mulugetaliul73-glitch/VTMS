@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvWelcomeRole"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TMS Dashboard"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvFleetSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:text="Total Vehicles: 0 | Active: 0"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnVehicles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Vehicle Management" />
+
+        <Button
+            android:id="@+id/btnDriversSchedules"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="2. Drivers, Shifts &amp; Overtime" />
+
+        <Button
+            android:id="@+id/btnRoutesStops"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="3. Areas, Routes, Stops &amp; Point Times" />
+
+        <Button
+            android:id="@+id/btnVehicleLogs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="4. Vehicle Logs (Fuel, Repair, Oil, Tyres, Battery)" />
+
+        <Button
+            android:id="@+id/btnVehicleSales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="5. Vehicle Sales" />
+
+        <Button
+            android:id="@+id/btnVehicleRequests"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="6. Vehicle Requests &amp; Approvals (TO/CTC/VC)" />
+
+        <Button
+            android:id="@+id/btnInventory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="7. Inventory Management" />
+
+        <Button
+            android:id="@+id/btnBudgetsExpenditures"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="8. Budgets &amp; Expenditures" />
+
+        <Button
+            android:id="@+id/btnReports"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="9. Reports &amp; PDF Export" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Logout" />
+
+    </LinearLayout>
+</ScrollView>

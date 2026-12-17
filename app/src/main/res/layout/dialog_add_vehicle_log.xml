@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Dark Purple Header -->
+        <TextView
+            android:id="@+id/tvLogModalTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#241663"
+            android:padding="16dp"
+            android:text="Add Vehicle Log"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Vehicle Dropdown -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vehicle"
+                android:textColor="#444444"
+                android:textSize="12sp" />
+
+            <Spinner
+                android:id="@+id/spLogVehicle"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="10dp"
+                android:background="@android:drawable/btn_dropdown"
+                android:paddingHorizontal="8dp" />
+
+            <!-- Log Type Dropdown -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Log Type"
+                android:textColor="#444444"
+                android:textSize="12sp" />
+
+            <Spinner
+                android:id="@+id/spLogCategory"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="10dp"
+                android:background="@android:drawable/btn_dropdown"
+                android:paddingHorizontal="8dp" />
+
+            <!-- Date Picker Field -->
+            <EditText
+                android:id="@+id/etLogDate"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="10dp"
+                android:background="@android:drawable/edit_text"
+                android:clickable="true"
+                android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+                android:focusable="false"
+                android:hint="Date (mm/dd/yyyy)"
+                android:paddingHorizontal="12dp" />
+
+            <!-- Vendor Name -->
+            <EditText
+                android:id="@+id/etVendorName"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="10dp"
+                android:background="@android:drawable/edit_text"
+                android:hint="Vendor Name (e.g. PSO Station / Multan Auto Workshop)"
+                android:inputType="textCapWords"
+                android:paddingHorizontal="12dp" />
+
+            <!-- Quantity / Odometer & Total Cost Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etQuantityOrOdometer"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:background="@android:drawable/edit_text"
+                    android:hint="Qty / Reading (e.g. 50L / 45200km)"
+                    android:inputType="text"
+                    android:paddingHorizontal="12dp" />
+
+                <EditText
+                    android:id="@+id/etTotalCost"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:background="@android:drawable/edit_text"
+                    android:hint="Total Cost (Rs.)"
+                    android:inputType="numberDecimal"
+                    android:paddingHorizontal="12dp" />
+            </LinearLayout>
+
+            <!-- Details / Remarks -->
+            <EditText
+                android:id="@+id/etLogRemarks"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_marginBottom="18dp"
+                android:background="@android:drawable/edit_text"
+                android:gravity="top|start"
+                android:hint="Details / Description"
+                android:inputType="textMultiLine|textCapSentences"
+                android:padding="10dp" />
+
+            <!-- Action Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnCancelLog"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="#E0E0E0"
+                    android:text="Cancel"
+                    android:textColor="#333333" />
+
+                <Button
+                    android:id="@+id/btnSaveLog"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#241663"
+                    android:text="Save Log"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

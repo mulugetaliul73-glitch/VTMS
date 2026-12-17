@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3.2 Add Bus Details"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="14dp"
+            android:text="Enter complete bus details and click Add Vehicle to register in the fleet."
+            android:textSize="13sp" />
+
+        <!-- Vehicle Type -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vehicle Type"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spBusVehicleType"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp" />
+
+        <!-- Registration Number -->
+        <EditText
+            android:id="@+id/etBusRegNumber"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:hint="Registration Number (License Plate)"
+            android:inputType="textCapCharacters"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Make -->
+        <EditText
+            android:id="@+id/etBusMake"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:hint="Make (e.g. Toyota, Nissan, Isuzu)"
+            android:inputType="textCapWords"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Model -->
+        <EditText
+            android:id="@+id/etBusModel"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:hint="Model (Model name or year)"
+            android:inputType="textCapWords"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Fuel Type -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Fuel Type"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spBusFuelType"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp" />
+
+        <!-- Seating Capacity -->
+        <EditText
+            android:id="@+id/etBusSeatingCapacity"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:hint="Seating Capacity"
+            android:inputType="number"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Chassis Number -->
+        <EditText
+            android:id="@+id/etBusChassisNumber"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:hint="Chassis Number"
+            android:inputType="textCapCharacters"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Engine Number -->
+        <EditText
+            android:id="@+id/etBusEngineNumber"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:hint="Engine Number"
+            android:inputType="textCapCharacters"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Purchase Date -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Purchase Date"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etBusPurchaseDate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp"
+            android:clickable="true"
+            android:focusable="false"
+            android:hint="Select purchase date (mm/dd/yyyy)"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Status (Active/Inactive) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Status (Active / Inactive)"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spBusStatus"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp" />
+
+        <!-- Upload Vehicle Image -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Upload Vehicle Image"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/boxUploadBusImage"
+            android:layout_width="match_parent"
+            android:layout_height="136dp"
+            android:layout_marginTop="6dp"
+            android:background="#F5F7FB"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/ivBusPreview"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="Bus Image Preview"
+                android:src="@android:drawable/ic_menu_gallery" />
+
+            <TextView
+                android:id="@+id/tvBusImageLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="Tap to upload a clear image of the vehicle"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Action Buttons: Save / Add Vehicle & Cancel -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCancelBusDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:text="Cancel" />
+
+            <Button
+                android:id="@+id/btnSaveAddVehicle"
+                android:layout_width="wrap_content"
+                android:layout_height="46dp"
+                android:layout_marginStart="10dp"
+                android:text="Add Vehicle" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
